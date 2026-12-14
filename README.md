@@ -147,8 +147,3 @@ Enterprise networks need to be reliable, scalable and easy to manage. This case 
 3. Open `Lab1.pka`, `Lab2.pka` or `Lab3.pka` in Packet Tracer.
 4. Use the PCs' command prompts to run `ping` and `tracert`, and the router/switch CLI for `show` commands.
 
-## 13. Author
-
-**Name:** *(your name)*
-**Course / Institution:** *(add)*
-**Date:** December 2026
